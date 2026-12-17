@@ -1,0 +1,9 @@
+Input,Par1,Par2,Par3,Description,Comment/source
+Prior,0.5,,,Prior confidence of population freedom ,Design parameter
+PstarH,0.01369863,,,Pond level design prevalence,Design parameter; 1/73 epi units
+PstarA,0.05,,,Animal level design prevalence. Typically higher than PstarH,Design parameter
+target.pfree,0.95,0.99,,Target probability of freedom,
+Pintro,0.0245,,,Probability of introduction (per period),
+its,10000,,,Number of model iterations,
+larvae,Y,,,Should larvae be included in the model (i.e. are they susceptible)? Y or N,
+,,,,,
